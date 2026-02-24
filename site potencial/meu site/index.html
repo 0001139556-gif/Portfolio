@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Profissional - Amanda M.</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">AMM</div>
+    <nav>
+        <a href="#Home">Home</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#Habilidades">Habilidades</a>
+        <a href="#Formações">Formações</a>
+        <a href="#Contato">Contatar</a>
+    </nav>
+</header>
+
+<section class="hero" id="Home">
+   <h1>Amanda M.</h1>
+<h2>Desenvolvedora Front-End & Python</h2>
+<p class="frase-impacto">
+Transformando tecnologia em cuidado e soluções reais.
+</p>
+    <img src="WhatsApp Image 2026-02-22 at 00.00.19.jpeg" class="foto-perfil">
+    <p>Meu nome é  <span style="text-decoration: underline;">Amanda</span>, Tenho 17 anos e busco transformar a tecnologia em uma ferramenta de cuidado e apoio ao próximo. Possuo conhecimento em Python e HTML, desenvolvendo soluções digitais voltadas para simplificar e organizar o dia a dia de clientes e usuários.
+Tenho maior experiência em desenvolvimento web com foco em front-end, criando interfaces com identidade, estética e atratividade para tornar seu site mais profissional e funcional.</p>
+    <a href="#projetos" class="btn">Ver Projetos</a>
+    <a href="#Contato" class="btn">Contatar</a>
+    <a href="https://github.com/0001139556-gif/world_guessing_game" class="btn">Github</a>
+</section>
+
+
+
+<section id="projetos">
+    <h2>Projetos Recentes</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Projeto SAGA SENAI:</h3>
+            <p>GestarBem é um site de pré-natal digital que tem sido desenvolvido com o objetivo de trazer praticidade e organização para as gestantes com segurança.</p>
+        </div>
+        <div class="card">
+            <h3>World Guessing Game (Ranking Edition):</h3>
+            <p>O jogo de adivinhações consiste em descobrir o país através da dica concedida.</p>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="Habilidades">
+    <h2>Habilidades</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Hard Skills</h3>
+            <p><strong>Front End :</strong>Linguagens: HTML5, CSS3, Python. 
+                Conceitos: SPA (Single Page Applications), Responsividade, Acessibilidade (WCAG), SEO, Consumo de APIs REST
+                <p><strong>Back End :</strong> Linguagens: HTML5, CSS3, Python. 
+                Banco de Dados: MySQL, PostgreSQL</p>
+</p>
+</div>
+<div class="card">
+ <h3>Soft Skills</h3>
+            <p> Nível intermediário na <span style="text-decoration: underline;">Língua Inglesa</span>
+, trabalho em equipe,  proatividade, comunicação,  paciência,  liderança e olhar humanizado tanto para a equipe quanto para a entrega.</p>
+        </div>
+    </div>
+</section> 
+
+
+
+<section id="Formações">
+    <h2>Formações e ferramentas</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Escolaridade e cursos:</h3>
+            <ul>
+  <li>Colégio Tiradentes da PMMG: Ensino médio em andamento</li>
+  <li>Microlins: Informática Avançada</li>
+  <li>Instituto Ramacrisna: Desenvolvimento Web&Mobile </li>
+  <li>RNH: Curso Introdutório de programação</li>
+  <li>Senai: Técnico em desenvolvimento de sistemas</li>
+</ul>
+        </div>
+        <div class="card">
+            <h3>Ferramentas:</h3>
+            <p>VS Code, NetBeans, MySQL Workbench, GitHub Pages</p>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="Contato">
+    <h2>Nossa parceria será um sucesso!</h2>
+
+    <form>
+  <label for="nome">Nome:</label>
+  <input type="text" id="nome" name="nome" placeholder="Seu nome:">
+</form>
+
+<form>
+  <label for="Número">Número:</label>
+  <input type="number" id="Número" número="número" placeholder="Número de telefone:">
+</form>
+
+<form>
+  <label for="Data">Data:</label>
+  <input type="date" id="Data" data="data" placeholder="Data:">
+</form>
+
+ <p>No que posso te ajudar?</p>
+
+ <a href="mailto:0001139556@senaimgaluno.com.br?subject=Oportunidade&body=Olá Amanda! Vi seu portfólio
+e..." class="btn-contato">
+Contate-me agora.
+</a>
+
+</section>
+
+<footer>
+    © 2026 - Desenvolvido por Amanda S2
+</footer>
+
+<script>
+    const contato = document.querySelector("#Contato");
+
+    function mostrarContato() {
+        const posicao = contato.getBoundingClientRect().top;
+        const alturaTela = window.innerHeight;
+
+        if (posicao < alturaTela - 100) {
+            contato.classList.add("aparecer");
+        }
+    }
+
+    window.addEventListener("scroll", mostrarContato);
+    window.addEventListener("load", mostrarContato);
+</script>
+
+</body>
+</html>
